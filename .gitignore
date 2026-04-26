@@ -1,0 +1,6 @@
+# Standard gitignore for documentation templates
+.DS_Store
+*.log
+node_modules/
+.env
+.env.local
